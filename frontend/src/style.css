@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f7f7f8;
+}
+
+@layer components {
+  .chatgpt-bg {
+    @apply bg-[#f7f7f8];
+  }
+  
+  .chatgpt-header {
+    @apply bg-white border-b border-gray-200;
+  }
+  
+  .chatgpt-input {
+    @apply bg-white border border-gray-300 rounded-lg;
+  }
+  
+  .chatgpt-button {
+    @apply bg-[#10a37f] hover:bg-[#0d9171] text-white;
+  }
+}
+
